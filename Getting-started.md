@@ -23,7 +23,7 @@ sudo pacman -Syu && sudo pacman git npm docker-
 [Инструкция](https://docs.docker.com/desktop/install/windows-install/). Сил и терпения.
 Работа без докера чисто теоретически возможна, но требует ещё больших сил и терпения.
 #### nodejs
-Откройте терминал (win+R, в поле ввести cmd)
+Откройте терминал (win+R, в поле ввести cmd, нажать enter), вводим:
 ```
 winget install -e --id OpenJS.NodeJS
 ```
@@ -39,7 +39,38 @@ winget install -e --id Git.Git
 brew install git node docker
 ```
 
-## Собираем проект!
+## Тут нужно описать настройку git: токены, ide и всё такое
+
+## Устанавливаем и запускаем проект!
 
 ### Терминал
+
+```
+git clone https://github.com/openworld-community/ows-events 
+cd ows-events 
+docker compose -f docker-compose.dev.yml up # Сборка и запуск проекта
+```
+
+### WebStorm
+Если какой-то проект уже открыт: File > New > Project from Version Control System
+
+Если это первый запуск WebStorm: Get from VSC.
+
+В поле url вставляем:
+```
+https://github.com/openworld-community/ows-events
+```
+Кликаем на ОК, ждём конца скачивания и индексирования. 
+
+В правом верхем углу способ запуска > Edit Configurations... > Add new > Docker-compose
+
+В Compose file выбираем файл:
+```
+docker-compose.dev.yml
+```
+Теперь жмём на треугольничек :)
+
+
+### VS Code
+Когда-нибудь потом :)
 
