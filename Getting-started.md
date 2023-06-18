@@ -19,15 +19,18 @@ sudo pacman -Syu && sudo pacman git npm docker-
 
 ### Windows
 
-#### Docker Desktop
-[Инструкция](https://docs.docker.com/desktop/install/windows-install/). Сил и терпения.
+* **Docker Desktop**
+
+Вот [инструкция](https://docs.docker.com/desktop/install/windows-install/). Сил и терпения.
 Работа без докера чисто теоретически возможна, но требует ещё больших сил и терпения.
-#### nodejs
+* **nodejs**
+
 Откройте терминал (win+R, в поле ввести cmd, нажать enter), вводим:
 ```
 winget install -e --id OpenJS.NodeJS
 ```
-#### git
+* **git**
+
 В терминале:
 ```
 winget install -e --id Git.Git
@@ -74,7 +77,7 @@ docker-compose.dev.yml
 ### VS Code
 Когда-нибудь потом :)
 
-## Зачем все это, спрашиваете вы?
+## Зачем всё это, спрашиваете вы?
 
 В адресную строку любимого браузера вставляем:
 ```
@@ -82,6 +85,6 @@ docker-compose.dev.yml
 ```
 Мы на главной странице Афиши!
 
-## Дальнейшие шаги
+## А дальше что?
 
 сюда добавлю ссылки
