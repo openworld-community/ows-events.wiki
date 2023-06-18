@@ -37,7 +37,7 @@ winget install -e --id Git.Git
 ```
 
 ### MacOS
-
+Проще некуда:
 ```
 brew install git node docker
 ```
