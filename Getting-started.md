@@ -2,7 +2,7 @@
 ### Linux
 * Arch
 ```
-sudo pacman -Syu && sudo pacman git npm docker
+sudo pacman -Syu && sudo pacman -S git npm docker
 ```
 * Ubuntu. docker отдельно по [инструкции](https://docs.docker.com/desktop/install/ubuntu/)
 ```
@@ -14,7 +14,7 @@ sudo dnf install git nodejs
 ```
 * Artix, замените docker- на docker-<система инициализации>
 ```
-sudo pacman -Syu && sudo pacman git npm docker-
+sudo pacman -Syu && sudo pacman -S git npm docker-
 ```
 
 ### Windows
