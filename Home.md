@@ -10,7 +10,7 @@
 2. Ссылки на репозитории мобилок и парсинга<br>
 ГитЛаб: [Парсинг](https://gitlab.orby-tech.space/parsing/ows-events-parsing)<br>
 ГитХаб: [Afisha Peredelano Mobile](https://github.com/orgs/openworld-community/projects/14/views/2)<br>
-ГитХаб: [(Web Afisha Scrum](https://github.com/orgs/openworld-community/projects/6)
+ГитХаб: [Web Afisha Scrum](https://github.com/orgs/openworld-community/projects/6)
 <br><br>
 Trello: [Roadmap в Trello](https://trello.com/b/JJRyKoLj/roadmap)<br>
 
