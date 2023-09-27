@@ -19,7 +19,7 @@
 ГитХаб: [Afisha Peredelano Mobile](https://github.com/orgs/openworld-community/projects/14/views/2)<br>
 ГитХаб: [Web Afisha Scrum](https://github.com/orgs/openworld-community/projects/6)
 <p>
-Trello: [Roadmap в Trello](https://trello.com/b/JJRyKoLj/roadmap)
+Trello: [Roadmap в Trello](https://trello.com/b/JJRyKoLj/roadmap/)
 <p>
 
 3. Дизайны в Фигме:<br>
