@@ -11,6 +11,7 @@
 
 2. Ссылки на репозитории мобилок и парсинга<br>
 ГитЛаб: [Парсинг](https://gitlab.orby-tech.space/parsing/ows-events-parsing)<br>
+ГитХаб: [Afisha Peredelano Mobile](https://github.com/orgs/openworld-community/projects/14/views/2)<br>
 
 3. Дизайны в Фигме:<br>
 [Mobail](https://www.figma.com/file/ZE8KbqpcY017etexCYaR1d/iOS?type=design&node-id=0%3A1&mode=design&t=5ZFQpAbwYIegRK0u-1)<br>
