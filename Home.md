@@ -1,17 +1,18 @@
 План странички:
 
 0. О проекте
-1. Ссылки на стенды и прод:
+1. Ссылки на стенды и прод:<br>
 Сайты:<br>
 Прод: [Главный сервер - afisha.peredelano.com](https://afisha.peredelano.com)<br>
 Демо: [Демо-сервер - poster-demo-peredelano.orby-tech.space/](https://poster-demo-peredelano.orby-tech.space/)<br>
 Тест: [Тестовый сервер - poster-test-peredelano.orby-tech.space](https://poster-test-peredelano.orby-tech.space)<br>
 
-[Доска Афиши](https://github.com/orgs/openworld-community/projects/6)<br>
-
 2. Ссылки на репозитории мобилок и парсинга<br>
 ГитЛаб: [Парсинг](https://gitlab.orby-tech.space/parsing/ows-events-parsing)<br>
 ГитХаб: [Afisha Peredelano Mobile](https://github.com/orgs/openworld-community/projects/14/views/2)<br>
+ГитХаб: [https://github.com/orgs/openworld-community/projects/6](Web Afisha Scrum)<br>
+
+[Roadmap в Trello](https://trello.com/b/JJRyKoLj/roadmap)<br>
 
 3. Дизайны в Фигме:<br>
 [Mobail](https://www.figma.com/file/ZE8KbqpcY017etexCYaR1d/iOS?type=design&node-id=0%3A1&mode=design&t=5ZFQpAbwYIegRK0u-1)<br>
