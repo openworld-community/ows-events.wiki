@@ -18,7 +18,7 @@
 ГитЛаб: [Парсинг](https://gitlab.orby-tech.space/parsing/ows-events-parsing)<br>
 ГитХаб: [Afisha Peredelano Mobile](https://github.com/orgs/openworld-community/projects/14/views/2)<br>
 ГитХаб: [Web Afisha Scrum](https://github.com/orgs/openworld-community/projects/6)
-<p>
+<br><br>
 Trello: [Roadmap в Trello](https://trello.com/b/JJRyKoLj/roadmap/)
 <p>
 
