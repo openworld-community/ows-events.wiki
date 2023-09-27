@@ -3,9 +3,7 @@
 * Как мы делаем наш проект?
 * Какие наши цели?
 * Для кого мы делаем это всё?
- В **[Вектор](https://docs.google.com/document/d/1NTV49nQiS6wtj2jBwOmJh19Ix3Ew3bPLc49qsXc6WKE/edit#heading=h.wpxyd9et1zum)** вы сможете найти все ответы! А также на многое другое :)
-
-
+ В **[Векторе](https://docs.google.com/document/d/1NTV49nQiS6wtj2jBwOmJh19Ix3Ew3bPLc49qsXc6WKE/edit#heading=h.wpxyd9et1zum)** вы сможете найти все ответы! А также на многое другое :)
 
 Задачи перед Афишей:
 * Подготовить интерфейс к работе со всеми видами пользователей.
