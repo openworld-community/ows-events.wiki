@@ -2,5 +2,5 @@
 Все 4 [**Шаблона**](https://github.com/openworld-community/ows-events/issues/new/choose) для тасков.
 * **Bug report** - сообщение об ошибке.
 * **Feature request** - предложение новой фичи/функционала/идеи.
-* **Сommon Task** - задача для Бэклога.
-* **Developer Task** - новая задача.
+* **Сommon Task** - простая задача для Бэклога.
+* **Developer Task** - задача для разработчика.
