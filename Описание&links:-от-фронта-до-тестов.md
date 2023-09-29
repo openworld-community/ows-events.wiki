@@ -36,7 +36,7 @@
 ![изображение](https://github.com/openworld-community/ows-events/assets/33966405/bc321002-a19f-47e9-814c-c775cbde7f0d)<br>
 Это новая наша доска Web Afisha Scrum.
 
-[Доска Афиши](https://github.com/orgs/openworld-community/projects/6)
+[Старая Доска Афиши](https://github.com/orgs/openworld-community/projects/6)
 
 Тестирование происходит на Тестовом сервере.<br>
 Браузеры для тестов: Safary, Chrome, Firefox.<br>
