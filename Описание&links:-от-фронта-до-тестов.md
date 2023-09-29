@@ -33,6 +33,9 @@
 
 Обсуждение в Дискорде: [Канал Тесты](https://discord.com/channels/1117875108787273838/1153251226998288414)<br>
 [Создание тасков (задач)](https://github.com/orgs/openworld-community/projects/6/views/12)<br>
+![изображение](https://github.com/openworld-community/ows-events/assets/33966405/bc321002-a19f-47e9-814c-c775cbde7f0d)<br>
+Это новая наша доска Web Afisha Scrum.
+
 [Доска Афиши](https://github.com/orgs/openworld-community/projects/6)
 
 Тестирование происходит на Тестовом сервере.<br>
