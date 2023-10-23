@@ -15,11 +15,10 @@
 1. Ссылки на стенды и прод:<br>
 Сайты:<br>
 Прод: [Главный сервер - afisha.peredelano.com](https://afisha.peredelano.com)<br>
-Демо: [Демо-сервер - https://demo.afisha.peredelano.com/](https://demo.afisha.peredelano.com/)<br>
-Тест: [Тестовый сервер - https://test.afisha.peredelano.com/](https://test.afisha.peredelano.com/)<br>
+Демо: [Демо-сервер - demo.afisha.peredelano.com/](https://demo.afisha.peredelano.com/)<br>
+Тест: [Тестовый сервер - test.afisha.peredelano.com/](https://test.afisha.peredelano.com/)<br>
 
 2. Ссылки на репозитории мобилок и парсинга<br>
-ГитЛаб: [Парсинг](https://gitlab.orby-tech.space/parsing/ows-events-parsing)<br>
 ГитХаб: [Afisha Peredelano Mobile](https://github.com/orgs/openworld-community/projects/14/views/2)<br>
 ГитХаб: [Web Afisha Scrum](https://github.com/orgs/openworld-community/projects/6)
 <br><br>
