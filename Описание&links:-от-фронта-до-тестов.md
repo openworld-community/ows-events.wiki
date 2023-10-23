@@ -28,8 +28,8 @@
 ### Тестирование
 Сайты:<br>
 Прод: [Главный сервер - afisha.peredelano.com](https://afisha.peredelano.com)<br>
-Демо: [Демо-сервер - poster-demo-peredelano.orby-tech.space/](https://poster-demo-peredelano.orby-tech.space/)<br>
-Тест: [Тестовый сервер - poster-test-peredelano.orby-tech.space](https://poster-test-peredelano.orby-tech.space)
+Демо: [Демо-сервер - demo.afisha.peredelano.com](https://demo.afisha.peredelano.com/)<br>
+Тест: [Тестовый сервер - test.afisha.peredelano.com](https://test.afisha.peredelano.com/)
 
 Обсуждение в Дискорде: [Канал Тесты](https://discord.com/channels/1117875108787273838/1153251226998288414)<br>
 [Создание тасков (задач)](https://github.com/orgs/openworld-community/projects/6/views/12)<br>
@@ -38,7 +38,7 @@
 
 [Старая Доска Афиши](https://github.com/orgs/openworld-community/projects/6)
 
-Тестирование происходит на [Тестовом сервере](https://poster-test-peredelano.orby-tech.space).<br>
+Тестирование происходит на [Тестовом сервере](https://test.afisha.peredelano.com/).<br>
 Браузеры для тестов: Safary, Chrome, Firefox.<br>
-После этого код заливается на [Демо-сервер](https://poster-demo-peredelano.orby-tech.space/) и проверяется работоспособность всего сайта.<br>
+После этого код заливается на [Демо-сервер](https://demo.afisha.peredelano.com/) и проверяется работоспособность всего сайта.<br>
 После этого код заливается на Прод ([Главный сервер](https://afisha.peredelano.com)).
