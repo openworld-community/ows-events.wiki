@@ -15,8 +15,8 @@
 1. Ссылки на стенды и прод:<br>
 Сайты:<br>
 Прод: [Главный сервер - afisha.peredelano.com](https://afisha.peredelano.com)<br>
-Демо: [Демо-сервер - poster-demo-peredelano.orby-tech.space/](https://poster-demo-peredelano.orby-tech.space/)<br>
-Тест: [Тестовый сервер - poster-test-peredelano.orby-tech.space](https://poster-test-peredelano.orby-tech.space)<br>
+Демо: [Демо-сервер - https://demo.afisha.peredelano.com/](https://demo.afisha.peredelano.com/)<br>
+Тест: [Тестовый сервер - https://test.afisha.peredelano.com/](https://test.afisha.peredelano.com/)<br>
 
 2. Ссылки на репозитории мобилок и парсинга<br>
 ГитЛаб: [Парсинг](https://gitlab.orby-tech.space/parsing/ows-events-parsing)<br>
