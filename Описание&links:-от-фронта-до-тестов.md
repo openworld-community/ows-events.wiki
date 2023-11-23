@@ -39,6 +39,6 @@
 [Старая Доска Афиши](https://github.com/orgs/openworld-community/projects/6)
 
 Тестирование происходит на [Тестовом сервере](https://test.afisha.peredelano.com/).<br>
-Браузеры для тестов: Safary, Chrome, Firefox (приоритет - мобилки)<br>.
+Браузеры для тестов: Safary, Chrome, Firefox (приоритет - мобилки).<br>
 После этого код заливается на [Демо-сервер](https://demo.afisha.peredelano.com/) и проверяется работоспособность всего сайта.<br>
 После этого код заливается на Прод ([Главный сервер](https://afisha.peredelano.com)).
