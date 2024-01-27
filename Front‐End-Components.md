@@ -1,6 +1,6 @@
 Кнопки
 ```
-<CommonButton - копонент
+<CommonButton
 	:link="localePath(RoutePathEnum.HOME)"  
 	button-kind="ordinary"                  - вид кнопки описан в /components/ui/Button.vue 14 строка
 	icon-name="logout"                      - иконки в /assets/icon 
