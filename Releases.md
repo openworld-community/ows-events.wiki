@@ -1,6 +1,6 @@
 # List of releases
 ## June 26, 2024
-### Status: Deployed to prod on July 3, 2024
+### Status: Prod from July 3, 2024
 ### Release notes
 ##### Improve google analytics
   - split create event and edit event into different analytics events
