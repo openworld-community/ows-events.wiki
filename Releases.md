@@ -14,3 +14,10 @@
 ##### Fix bugs
   - fix fonts on cooperation page
 ##### Minor change favicon (increase size)
+***
+## July 11, 2024
+### Status: Demo
+### Release notes
+#### New "About" page
+#### Fix seo
+  -  Fix indexing google analytics
