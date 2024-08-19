@@ -22,7 +22,7 @@
 #### Fix seo
   -  Fix indexing google analytics
 ***
-##August 19, 2024
+## August 19, 2024
 ### Status: Demo
 ### Release notes
 #### Исправления текста на странице about
