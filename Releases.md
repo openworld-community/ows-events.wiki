@@ -23,7 +23,7 @@
   -  Fix indexing google analytics
 ***
 ## August 19, 2024
-### Status: Demo
+### Status: Prod
 ### Release notes
 #### Исправления текста на странице about
 #### Изменения домена для гугл аналитики
