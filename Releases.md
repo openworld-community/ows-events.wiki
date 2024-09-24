@@ -38,7 +38,7 @@
 #### Исправление бага с ценой (валютой) на странице создания ивента
 ***
 ## September 23, 2024
-### Status: Review
+### Status: Demo, September 24, 2024
 ### Release notes
 #### FIX: 1356 profile icons color
 #### FEATURE: 1174 added markap json-ld on main
