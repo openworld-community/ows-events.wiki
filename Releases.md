@@ -61,7 +61,7 @@
 * Rename userButtons.vue to UserButtons.vue
 * refactoring my events page and and event card
 * fix from background to img
-#### FEATURE: 1359 main card
+#### FEATURE: 1360 main card
 * time fixed and all data via format as string;
 * styles in detailes info
 #### FIX: 1357 tags sized fixed
