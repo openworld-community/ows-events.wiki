@@ -78,3 +78,70 @@
 #### FEATURE: 1296 global styles, page about;
 * Cherry-pick from 397a31b1c5aceb3ede3662af4d5414e0dbe3e9cf: корекция глобальных стилей согласно фигме;
 * добавил глобальные стили 
+***
+## October 2, 2024
+### Status: Prod
+### Release notes
+#### [FIX 1387: Time change when edit event](https://github.com/openworld-community/ows-events/pull/1400/commits/d1e1fa860dd32d32aba0bbe74befb69d28fd3b4a)
+* Remove console.log
+* Fix types
+* Fix timezones bug when edit event
+* date for initial value while edit fixed
+#### [FEATURE: main page refactoring](https://github.com/openworld-community/ows-events/pull/1400/commits/64bb154ab4e0e73fe96b5eeb83e75b75ce6cecc6)
+* removed console.log
+* fixed second date - temoved utc in datepicker
+* types removed to common/location
+* removed store from main page
+#### [FIX: Logo click](https://github.com/openworld-community/ows-events/pull/1400/commits/6c5e66ac6929802e8af473146d5a1ccbf884caf9)
+* fixed logo click
+* fixed go to home log0-click
+***
+## November 8, 2024
+### Status: Demo
+### Release notes
+#### [FEATURE 1416:](https://github.com/openworld-community/ows-events/pull/1460/commits/dc2e2ef09473c3a9366de2f17472a92e0ef54a0e)
+* changed title and descrition length
+#### [FEATURE 1142: frontend build optimization](https://github.com/openworld-community/ows-events/pull/1460/commits/e8640af687daf0e60f85f1d642f96e1357a29eab)
+* Add workflows and new docker-compose files for prod and demo environments
+* Update build-and-push-test.yml
+* Update deploy-test.yml
+* Add login back
+* Remove login (try to access public image)
+* Remove unused imports
+* Change win config
+* Remove tokens;
+* Change dev config to work with new env variables;
+* Remove console.log
+* Add new test workflow;
+* Remove autotrigger of old workflow;
+* Change backend env variables name
+#### [FEATURE 1401: create event poster](https://github.com/openworld-community/ows-events/pull/1460/commits/c0e4d769f5a48c5113369b10d976440ca1fbcd32)
+* poster chenged
+* fixed shrinking of poster when descr big and organizer on desktop
+* cherry-pick: poster fixed and positioned in ebent page
+* добавил картинку поправил стили
+* Правки по стилям и названиям
+* Правки связанные с переводом
+* правки названия container
+* Добавил в переводы поле poster . Вернул глобал стиль для btn
+* Убрал класс font-size и сделал кнопки через position
+* Поправил перевод
+* Заменил бэкграунд, кнопки нарисованы
+* Сделал постер отдельным компонентом
+* Изменил стили для текста согласно фигма
+* Поправил имя класса
+* Удалил из Icon.vue
+* Убрал itemprop
+* Правки от теста гит
+* Правки языка
+* Правки
+* Поправил стили
+* Стили и адаптив
+* Карточка событий плюс через компонент
+* cherry-pick: Карточка событий1
+#### [FIX 1436: Profile button text](https://github.com/openworld-community/ows-events/pull/1460/commits/9a2387bc95985dd48f444466cb49f34c1aa789f9)
+* Текст Личный кабинет
+* Поменял имя кнопки
+#### [FIX 1438: registration link text](https://github.com/openworld-community/ows-events/pull/1460/commits/6d016bca403aa7aca2ddc157c09770305105f3bd)
+* Изменил текст
+* Изменил "Регистрация аккаунта"
