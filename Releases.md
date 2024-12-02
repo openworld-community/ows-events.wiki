@@ -160,7 +160,7 @@
   * Add log for cases when s3 cred dont entered fully
   * Fix displaying img problem
 * Add forgotten env variable S3_ENDPOINT
-#### [FIX 1422: event page go back button](https://github.com/openworld-community/ows-events/pull/1495/commits/85310d0becaeae707a26bb0acbea47140357bce8) 
+#### [FIX 1423: event page go back button](https://github.com/openworld-community/ows-events/pull/1495/commits/85310d0becaeae707a26bb0acbea47140357bce8) 
 * console removed
 * removed back buttons on mobile, returned title on mobile, refactor header
 #### [FIX 1473: fixing delete event on desktop](https://github.com/openworld-community/ows-events/pull/1495/commits/16e3691c3ae969d95395a4cf38f121ff23403712)
