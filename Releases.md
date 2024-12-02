@@ -145,3 +145,39 @@
 #### [FIX 1438: registration link text](https://github.com/openworld-community/ows-events/pull/1460/commits/6d016bca403aa7aca2ddc157c09770305105f3bd)
 * Изменил текст
 * Изменил "Регистрация аккаунта"
+***
+## November 27, 2024
+### Status: Demo
+### Release notes
+#### [FEATURE 1402: integration s3 for storing images](https://github.com/openworld-community/ows-events/pull/1495/commits/fc56294d8f12f7e73f21bb9fb369db85b2ea71fe) 
+* Cherry-pick https://github.com/openworld-community/ows-events/commit/59de3e7efc3364fd952f1c1e6c98c04522b4ea00:
+  * Add s3 integration with a hetzner object storage
+* Cherry-pick https://github.com/openworld-community/ows-events/commit/7788b2bd63b813a2d080b464ffe234749de4d300;
+  * Fix image deletion;
+  * Fix required s3 creds;
+* cherry-pick https://github.com/openworld-community/ows-events/commit/9ea053c2cfefb1fff136a65fe383bc9046feac66:
+  * Fix wrong env naming
+  * Add log for cases when s3 cred dont entered fully
+  * Fix displaying img problem
+* Add forgotten env variable S3_ENDPOINT
+#### [FIX 1432: event page go back button](https://github.com/openworld-community/ows-events/pull/1495/commits/85310d0becaeae707a26bb0acbea47140357bce8) 
+* console removed
+* removed back buttons on mobile, returned title on mobile, refactor header
+#### [FIX 1473: fixing delete event on desktop](https://github.com/openworld-community/ows-events/pull/1495/commits/16e3691c3ae969d95395a4cf38f121ff23403712)
+#### [FEATURE 1440: spacing and picture size](https://github.com/openworld-community/ows-events/pull/1495/commits/b116a4b9409aed6218cad18590cf33db596848d2) 
+* minor fix
+* aspect ratio 16/9 image changed
+* wrapping and adding divider
+* row gap between events
+* added some loader and not found properties
+* Cherry-pick https://github.com/openworld-community/ows-events/commit/c7aed36e33c89d6b9a784923b4fd2a8a6edda9d4:
+  * deleted duplicated properties
+* 16/9 on the main page
+* 16/9 image on preview
+* edited on 5px for mobile
+* deleted unusable property
+#### [FEATURE 1496: disable staging indexation](https://github.com/openworld-community/ows-events/pull/1495/commits/e50d9ad578931c69a1ac072dc892e792cff2b258) 
+* Remove indexation on dev, test and demo environments;
+* Update nuxtjs/robots config;
+* Update nuxtjs/robots;
+#### Remove triggers of old demo and prod workflows
