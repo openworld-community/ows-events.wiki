@@ -181,3 +181,11 @@
 * Update nuxtjs/robots config;
 * Update nuxtjs/robots;
 #### Remove triggers of old demo and prod workflows
+### Hotfixes:
+#### [FIX 1502: word breaking fix](https://github.com/openworld-community/ows-events/pull/1507/commits/20001cfe5cc7e77096bf11f08a3cb696726b1224) 
+* Change word breaking to break-word;
+#### [FEATURE 1503: mobile pages favourites and my events](https://github.com/openworld-community/ows-events/pull/1507/commits/46fc8fcbaa6c5f09df8ea1645027d2d47e626f73) 
+* Fix forgotten styles
+* Fix spacing and unify headers logic
+* Fix titles on mobile;
+***
