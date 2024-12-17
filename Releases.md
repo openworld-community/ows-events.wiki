@@ -97,7 +97,7 @@
 * fixed go to home log0-click
 ***
 ## November 8, 2024
-### Status: Demo
+### Status: Prod, Dec 17, 2024
 ### Release notes
 #### [FEATURE 1416:](https://github.com/openworld-community/ows-events/pull/1460/commits/dc2e2ef09473c3a9366de2f17472a92e0ef54a0e)
 * changed title and descrition length
@@ -147,7 +147,7 @@
 * Изменил "Регистрация аккаунта"
 ***
 ## November 27, 2024
-### Status: Demo
+### Status: Prod, Dec 17, 2024
 ### Release notes
 #### [FEATURE 1402: integration s3 for storing images](https://github.com/openworld-community/ows-events/pull/1495/commits/fc56294d8f12f7e73f21bb9fb369db85b2ea71fe) 
 * Cherry-pick https://github.com/openworld-community/ows-events/commit/59de3e7efc3364fd952f1c1e6c98c04522b4ea00:
