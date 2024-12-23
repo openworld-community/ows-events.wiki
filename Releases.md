@@ -189,3 +189,57 @@
 * Fix spacing and unify headers logic
 * Fix titles on mobile;
 ***
+***
+## December 23, 2024
+### Status: Review, Dec 23, 2024
+### Release notes
+#### [FIX 1457: price icon](https://github.com/openworld-community/ows-events/pull/1501);
+#### [FIX 1503: mobile page titles](https://github.com/openworld-community/ows-events/pull/1505);
+#### [FEATURE 1428: pagination;](https://github.com/openworld-community/ows-events/pull/1542/commits/dbee1054376c30df0043531111dec65596540fe2)
+* Fix spacing between filters and events
+* небольшие изменения стилей
+* style changes
+* Добавлены иконки исправлены стили
+* Fix bug with controls shown on mobile|tablet pages when no events were exist
+* добавлена и обновлена документация
+* Cherry-pick https://github.com/openworld-community/ows-events/commit/756aa1c5c1cb032fc1dd751ce5420222ddcf37b5: лишние надписи снизу перенесены в пагинацию
+* фикс на предупреждения ?? ts
+* Стилизация, и расположение элементов под дизайн
+* Добавление, фиксы иконок и картинок
+* Фиксы стилей и количества ивентов на странице в зависимости от разрешения
+* Fix typo
+* Cherry-pick https://github.com/openworld-community/ows-events/commit/ff701da2f8b616177938a9c99e0f71ce26f4a233: Add city and country * pagination
+* Refactor api request (tmp)
+* добавлены inject
+* Предварительная версия пагинации
+* Fix types
+* Fix types
+* Add pagination backend
+#### [FIX 1472: Заголовки поставлены в центр на мобильном и планшетном разрешнии](https://github.com/openworld-community/ows-events/pull/1542/commits/f2b6cb39661c2817b4533d2acf865f625d643cc6)
+#### [FIX 1450: icons color profile page](https://github.com/openworld-community/ows-events/pull/1542/commits/09de6937393dd2d8857572f2bf90905ba56de3f9)
+* Cherry-pick https://github.com/openworld-community/ows-events/commit/d3a5234804e1b80172ff01448327236a6a310bbd: incident/1450-changing-the-colour-of-icons-in-the-personal-account
+#### [FEATURE 1490: rendering optimization](https://github.com/openworld-community/ows-events/pull/1542/commits/53fed674e54e993f06e39176d761f64a9fcdbb8b)
+* config changed
+* img updated on NuxtImg
+* nuxt.config update
+#### [FEATURE 1480: SEO optimization](https://github.com/openworld-community/ows-events/pull/1542/commits/903f2d610a868fdcaaf7359c50060f060cd67107)
+* Remove canonical
+* Fix year in keywords
+* Fix types
+* Refactor pagination a bit to optimize requests;
+* Optimize SEO;
+#### [FIX 1464: double event in ld+json](https://github.com/openworld-community/ows-events/pull/1542/commits/f2c80cbe08dcd79da97c01ec4ea4c0735c187945)
+* Remove calculating ld+json date on server side
+#### [FIX 1524: pagination highlight](https://github.com/openworld-community/ows-events/pull/1542/commits/6595cfb1ae2711ecd2d89550e143010b3af0a965)
+* Фикс с обновлением стилей пагинации, обновлена документация
+#### [FIX 1452: support icon color](https://github.com/openworld-community/ows-events/pull/1542/commits/0a8cc7cbb396d078330592810a77d896fc9719ed)
+* Изменен цвет иконки в соответствии с макетом
+#### [FIX 1517: cooperation page, text centred](https://github.com/openworld-community/ows-events/pull/1542/commits/c06b3740acacdd190375afcf1db916763a496984)
+* Заголовк поставлен на центр на планшете, переделано на min-width
+#### [FIX 1433: delete paypal](https://github.com/openworld-community/ows-events/pull/1542/commits/d3831d49e13c759c8c495b18b2751dcd44aa6344)
+* deleted paypal and style fixes
+#### [FIX 1486: change name to an event](https://github.com/openworld-community/ows-events/pull/1542/commits/a8320968a8c1120c93688373ceb2cabb7e4dc985)
+* updated on Create an event
+* changed all iterations of create event on Create new event
+#### [FIX 1538: fix static rendering problem](https://github.com/openworld-community/ows-events/pull/1542/commits/8cf0e4f042c28e25359ca2fce463152cacf0042f)
+* updated static on client side
