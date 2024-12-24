@@ -191,7 +191,7 @@
 ***
 ***
 ## December 23, 2024
-### Status: Review, Dec 23, 2024
+### Status: Demo, Dec 24, 2024
 ### Release notes
 #### [FIX 1457: price icon](https://github.com/openworld-community/ows-events/pull/1501);
 #### [FIX 1503: mobile page titles](https://github.com/openworld-community/ows-events/pull/1505);
