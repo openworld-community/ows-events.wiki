@@ -243,3 +243,20 @@
 * changed all iterations of create event on Create new event
 #### [FIX 1538: fix static rendering problem](https://github.com/openworld-community/ows-events/pull/1542/commits/8cf0e4f042c28e25359ca2fce463152cacf0042f)
 * updated static on client side
+***
+## January 23, 2025
+### Status: Review, Jan 23, 2025
+### Release notes
+#### [FIX 1549: Change colour of logout icon](https://github.com/openworld-community/ows-events/pull/1557/commits/c6ba19ba4062f1de900d3e2c32b90745b78fd804)
+#### [FEATURE 1243: Добавлена и настроена библиотека генерации sitemap](https://github.com/openworld-community/ows-events/pull/1556)
+* Sitemap library added and configured
+* Fix types
+* Add controller for seo purposes
+* Add api for seo purposes
+* Add types for seo purposes
+* Reforge frontend sitemap.xml generation
+* Fix types
+* [Exclude pages](https://github.com/openworld-community/ows-events/pull/1563/commits/89c5d6e5e86563cef6dbfc8315d0796df4459a02)
+#### [IMPROVE: Add prometheus metrics and traefik dashboard](https://github.com/openworld-community/ows-events/pull/1563/commits/51faf441fd5c04ff0e06ed02d6dd6a8bf0c0ca2a)
+* Fix escaping
+* Update traefik version (hotfix)
