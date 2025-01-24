@@ -245,7 +245,7 @@
 * updated static on client side
 ***
 ## January 23, 2025
-### Status: Review, Jan 23, 2025
+### Status: Prod, Jan 24, 2025
 ### Release notes
 #### [FIX 1549: Change colour of logout icon](https://github.com/openworld-community/ows-events/pull/1557/commits/c6ba19ba4062f1de900d3e2c32b90745b78fd804)
 #### [FEATURE 1243: Добавлена и настроена библиотека генерации sitemap](https://github.com/openworld-community/ows-events/pull/1556)
