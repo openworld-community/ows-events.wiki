@@ -262,7 +262,7 @@
 * Update traefik version (hotfix)
 ***
 ## February 01, 2025
-### Status: Demo, Feb 3, 2025
+### Status: Prod, Feb 3, 2025
 ### Release notes
 #### [Feature 1420: 1420 - Добавление и удлаение из избранного с главной страницы](https://github.com/openworld-community/ows-events/issues/1420)
 * [Add special variable '$event' to custom Button and LikeButton components providing possibility to use event modifiers](https://github.com/openworld-community/ows-events/pull/1567/commits/ae5a6a968a0fa2cb86ec1a4f982271a7c8c98961)
