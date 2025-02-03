@@ -260,3 +260,14 @@
 #### [IMPROVE: Add prometheus metrics and traefik dashboard](https://github.com/openworld-community/ows-events/pull/1563/commits/51faf441fd5c04ff0e06ed02d6dd6a8bf0c0ca2a)
 * Fix escaping
 * Update traefik version (hotfix)
+***
+## February 01, 2025
+### Status: Demo, Feb 3, 2025
+### Release notes
+#### [Feature 1420: 1420 - Добавление и удлаение из избранного с главной страницы](https://github.com/openworld-community/ows-events/issues/1420)
+* [Add special variable '$event' to custom Button and LikeButton components providing possibility to use event modifiers](https://github.com/openworld-community/ows-events/pull/1567/commits/ae5a6a968a0fa2cb86ec1a4f982271a7c8c98961)
+* [Add LikeButton component near title in event preview card.](https://github.com/openworld-community/ows-events/pull/1567/commits/e7fdef3676f992b391ee26aacaf00f4dbe90288c)
+* Update styles
+#### [IMPROVE: Fix/fix wrong redirect code for main page](https://github.com/openworld-community/ows-events/pull/1569)
+* Add correct status code for main page redirect
+* Change wrong prefixes
