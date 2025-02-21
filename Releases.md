@@ -271,3 +271,20 @@
 #### [IMPROVE: Fix/fix wrong redirect code for main page](https://github.com/openworld-community/ows-events/pull/1569)
 * Add correct status code for main page redirect
 * Change wrong prefixes
+***
+## February 21, 2025
+### Status: Review, Feb 21, 2025
+### Release notes
+#### [FIX 1381: стили на странице страны](https://github.com/openworld-community/ows-events/pull/1582/commits/00c7d66e6b708f054572ed9f7d631d6bf662af6d)
+* cherrypick c6db36dbd64429ff45b46a0ac47e76d6f03994d7: incident/1381-fix-styles-on-the-country-page
+#### [FIX 1471: Исправление расположения иконок в футере на планшете https://github.com/openworld-community/ows-events/pull/1575](https://github.com/openworld-community/ows-events/pull/1582/commits/1367d0a2c385db15bfb8f700939d05eaad993f1f)
+* Fix icons placement on tablet;
+* Component need refactoring;
+#### [FIX 1554: Исправление модального окна на планшете](https://github.com/openworld-community/ows-events/pull/1576)
+* Fix modal background
+* Add picture for tablet modal info
+* Fix picture for tablet modal info
+#### [FIX 1574: Начертание шрифта](https://github.com/openworld-community/ows-events/pull/1582/commits/799952c01c7b8cfdab227fc52d229e5efb7037a7)
+* incident/1574-make-the-font-bold-the-same-in-different-browsers
+#### [FIX 1577: обрезка ссылок после якоря](https://github.com/openworld-community/ows-events/pull/1582/commits/277d11bd59894e3d5617e5519689f25f27a5b36c)
+* trimming link after #(anchor) symbol (#1577)
