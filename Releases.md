@@ -288,3 +288,12 @@
 * incident/1574-make-the-font-bold-the-same-in-different-browsers
 #### [FIX 1577: обрезка ссылок после якоря](https://github.com/openworld-community/ows-events/pull/1582/commits/277d11bd59894e3d5617e5519689f25f27a5b36c)
 * trimming link after #(anchor) symbol (#1577)
+***
+## March 05, 2025
+### Status: Review, March 05, 2025
+### Release notes
+#### [FEATURE 1579: Add wsrv to images at the event page](https://github.com/openworld-community/ows-events/pull/1591/commits/e4e9bf50f2f7946955721b2018e367d668a24d2a)
+#### [FIX 1463: incident google icon blinking](https://github.com/openworld-community/ows-events/pull/1591/commits/b51119ffbff0a6b3b936eda3386ddc61b6ec12e4)
+#### [FIX 1588: Add correct transformation cities and countries to url in sitemap](https://github.com/openworld-community/ows-events/pull/1591/commits/fb9871c383adb8a1faa7a00f2f5de9cf57b443e1)
+#### [HOTFIX: fix ld-json problem](https://github.com/openworld-community/ows-events/pull/1591/commits/0b25e4dc38150712cb4036e177a25dd13761d6e4)
+#### [FEATURE 1585: Add validation on backend](https://github.com/openworld-community/ows-events/pull/1591/commits/7a9c8b8f4ddc543079622c20dbe49982c22c22ab)
