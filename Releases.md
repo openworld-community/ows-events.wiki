@@ -273,7 +273,7 @@
 * Change wrong prefixes
 ***
 ## February 21, 2025
-### Status: Demo, Feb 24, 2025
+### Status: Prod, Feb 28, 2025
 ### Release notes
 #### [FIX 1381: стили на странице страны](https://github.com/openworld-community/ows-events/pull/1582/commits/00c7d66e6b708f054572ed9f7d631d6bf662af6d)
 * cherrypick c6db36dbd64429ff45b46a0ac47e76d6f03994d7: incident/1381-fix-styles-on-the-country-page
