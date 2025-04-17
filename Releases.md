@@ -296,4 +296,5 @@
 #### [FIX 1463: incident google icon blinking](https://github.com/openworld-community/ows-events/pull/1591/commits/b51119ffbff0a6b3b936eda3386ddc61b6ec12e4)
 #### [FIX 1588: Add correct transformation cities and countries to url in sitemap](https://github.com/openworld-community/ows-events/pull/1591/commits/fb9871c383adb8a1faa7a00f2f5de9cf57b443e1)
 #### [HOTFIX: fix ld-json problem](https://github.com/openworld-community/ows-events/pull/1591/commits/0b25e4dc38150712cb4036e177a25dd13761d6e4)
-#### [FEATURE 1585: Add validation on backend](https://github.com/openworld-community/ows-events/pull/1591/commits/7a9c8b8f4ddc543079622c20dbe49982c22c22ab)
+#### ~~[FEATURE 1585: Add validation on backend](https://github.com/openworld-community/ows-events/pull/1591/commits/7a9c8b8f4ddc543079622c20dbe49982c22c22ab)
+***
